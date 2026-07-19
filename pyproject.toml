@@ -1,0 +1,9 @@
+[project]
+name = "lekce-1-llm-api-connection"
+version = "0.1.0"
+description = "Tool calling (get_fx_rate) proti lokálně běžícímu LLM přes OpenAI-kompatibilní API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.40.0",
+]
